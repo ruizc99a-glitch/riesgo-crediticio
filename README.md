@@ -3,7 +3,7 @@
 ## Contexto
 Una plataforma de préstamos entre personas quiere reducir los impagos
 sin dejar de prestarle a buenos clientes.
-✍️ (2-3 frases: ¿por qué le importa esto al negocio? ¿qué pierde si no lo resuelve?)
+Para la empresa es importante reducir los impagos, porque así protegen su dinero, mantienen su rentabilidad y garantizan que puedan seguir prestando a mas personas
 
 ## Definiciones
 - **Impago:** préstamo con estatus "Charged Off" o "Default".
@@ -19,7 +19,7 @@ sin dejar de prestarle a buenos clientes.
 Lending Club Loan Data (2007–2018), fuente pública en Kaggle.
 
 ## Consideraciones éticas
-✍️ (1-2 frases: ¿qué variables no usarías para decidir a quién prestar y por qué?)
+Las variables que no usaría para decidir a quién prestar serian, su edad, su lugar de residencia, su género, su lugar socioeconómico, por que usar una de estas variables para negar un prestamos podría ser motivo de discriminación. 
 
 ## Herramientas
 SQL (PostgreSQL) · Python (pandas) · Power BI · Git
