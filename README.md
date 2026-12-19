@@ -3,7 +3,7 @@
 ## Contexto
 Una plataforma de préstamos entre personas quiere reducir los impagos
 sin dejar de prestarle a buenos clientes.
-Para la empresa es importante reducir los impagos, porque así protegen su dinero, mantienen su rentabilidad y garantizan que puedan seguir prestando a mas personas
+Para la empresa es importante reducir los impagos, porque así protegen su dinero, mantienen su rentabilidad y garantizan que puedan seguir prestando a más personas. sin embargo, tiene que encontrar un equilibrio, no sacrificar demasiadas oportunidades de prestar dinero a buenos clientes, el objetivo es maximizar la rentabilidad sostenible, no simplemente minimizar el porcentaje de rechazos o impagos.
 
 ## Definiciones
 - **Impago:** préstamo con estatus "Charged Off" o "Default".
@@ -19,7 +19,7 @@ Para la empresa es importante reducir los impagos, porque así protegen su diner
 Lending Club Loan Data (2007–2018), fuente pública en Kaggle.
 
 ## Consideraciones éticas
-Las variables que no usaría para decidir a quién prestar serian, su edad, su lugar de residencia, su género, su lugar socioeconómico, por que usar una de estas variables para negar un prestamos podría ser motivo de discriminación. 
+Las variables que no usaría para decidir a quién prestar serian, su edad, su lugar de residencia y su género por que usar una de estas variables para negar un prestamos podría ser motivo de discriminación. 
 
 ## Herramientas
 SQL (PostgreSQL) · Python (pandas) · Power BI · Git
